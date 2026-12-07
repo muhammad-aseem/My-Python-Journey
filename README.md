@@ -13,6 +13,7 @@ Documenting my journey through Python programming, from fundamental concepts to 
 | [Treasure Island Game](Treasure-Island-Game/) | Interactive text game | `python Treasure-Island-Game/main.py` |
 | [Rock Paper Scissors](rock-paper-scissors/) | Game logic | `python rock-paper-scissors/Main.py` |
 | [Password Generator](python-password-generator/) | Randomized generation | `python python-password-generator/app.py` |
+| [Hangman Game](Hangman-Game/) | Loops, lists, strings and game logic | `python Hangman-Game/game.py` |
 
 ## About this repository
 
