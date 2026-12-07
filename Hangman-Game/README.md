@@ -14,4 +14,4 @@ An interactive command-line Hangman game built using Python to strengthen my pro
 
 ## How to Play
 
-Run `python main.py` and guess the hidden word.
+Run `python game.py` and guess the hidden word.
