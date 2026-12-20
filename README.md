@@ -14,6 +14,7 @@ Documenting my journey through Python programming, from fundamental concepts to 
 | [Rock Paper Scissors](rock-paper-scissors/) | Game logic | `python rock-paper-scissors/Main.py` |
 | [Password Generator](python-password-generator/) | Randomized generation | `python python-password-generator/app.py` |
 | [Hangman Game](Hangman-Game/) | Loops, lists, strings and game logic | `python Hangman-Game/game.py` |
+| [Caesar Cipher](Caesar-Cipher/) | Functions, encryption, decryption and loops | `python Caesar-Cipher/main.py` |
 
 ## About this repository
 
