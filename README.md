@@ -15,6 +15,7 @@ Documenting my journey through Python programming, from fundamental concepts to 
 | [Password Generator](python-password-generator/) | Randomized generation | `python python-password-generator/app.py` |
 | [Hangman Game](Hangman-Game/) | Loops, lists, strings and game logic | `python Hangman-Game/game.py` |
 | [Caesar Cipher](Caesar-Cipher/) | Functions, encryption, decryption and loops | `python Caesar-Cipher/main.py` |
+| [Blind Auction](Blind-Auction/) | Dictionaries, functions, loops and finding maximum values | `python Blind-Auction/main.py` |
 
 ## About this repository
 
