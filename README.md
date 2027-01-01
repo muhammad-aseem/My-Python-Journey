@@ -16,6 +16,7 @@ Documenting my journey through Python programming, from fundamental concepts to 
 | [Hangman Game](Hangman-Game/) | Loops, lists, strings and game logic | `python Hangman-Game/game.py` |
 | [Caesar Cipher](Caesar-Cipher/) | Functions, encryption, decryption and loops | `python Caesar-Cipher/main.py` |
 | [Blind Auction](Blind-Auction/) | Dictionaries, functions, loops and finding maximum values | `python Blind-Auction/main.py` |
+| [Calculator](Calculator/) | Function references, dictionaries, return values and continuous calculations | `python Calculator/main.py` |
 
 ## About this repository
 
