@@ -17,6 +17,7 @@ Documenting my journey through Python programming, from fundamental concepts to 
 | [Caesar Cipher](Caesar-Cipher/) | Functions, encryption, decryption and loops | `python Caesar-Cipher/main.py` |
 | [Blind Auction](Blind-Auction/) | Dictionaries, functions, loops and finding maximum values | `python Blind-Auction/main.py` |
 | [Calculator](Calculator/) | Function references, dictionaries, return values and continuous calculations | `python Calculator/main.py` |
+| [Blackjack Capstone](Blackjack/) | Functions, lists, score calculation, loops and game logic | `python Blackjack/main.py` |
 
 ## About this repository
 
